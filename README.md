@@ -1,4 +1,6 @@
-## 👋Hi, I'm Tarun H K
+## 👋Hi, I'm Tarun H K, an Information Science Engineering student at M S Ramaiah Institute of Technology in Bengaluru.
+
+
 
 <!--
 **tarunhk/tarunhk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
